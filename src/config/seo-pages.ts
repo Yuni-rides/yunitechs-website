@@ -95,7 +95,7 @@ export const seoPages: Record<string, SeoPage> = {
   ),
   "/contact": page(
     "Contact Yuni Tech | Get a Software Project Estimate",
-    "Tell us what you want to build and get a project estimate from Yuni Tech. Call +1 (415) 791-5224 or visit 2261 Market St, Suite 2015, San Francisco.",
+    "Tell us what you want to build and get a project estimate from Yuni Tech. Call +1 (415) 517-9693 or visit 2261 Market St, Suite 2015, San Francisco.",
     "Contact Yuni Tech",
     "contact Yuni Tech",
     ["software project estimate", "hire software developers"],

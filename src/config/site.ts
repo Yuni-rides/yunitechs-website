@@ -24,9 +24,9 @@ export const siteConfig = {
     instagram: "https://instagram.com/yunisolution",
     facebook: "https://www.facebook.com/people/Yuni-Tech-Inc/61594965892484/",
     youtube: "https://www.youtube.com/channel/UCuKQPjDa7--OGy8cbMyLDVw",
-    phone: "+1 (415) 791 5224",
+    phone: "+1 (415) 517 9693",
     /** E.164, for tel: links and structured data. */
-    phoneE164: "+14157915224",
+    phoneE164: "+14155179693",
   },
   offices: [
     {
