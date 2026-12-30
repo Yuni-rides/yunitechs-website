@@ -9,4 +9,5 @@ export * from "./move-together";
 export * from "./our-product";
 export * from "./our-work";
 export * from "./trusted-by";
+export * from "./verified-badge";
 export * from "./who-we-are";
