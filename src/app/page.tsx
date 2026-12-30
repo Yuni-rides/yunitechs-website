@@ -8,7 +8,6 @@ import {
   MoveTogether,
   OurWork,
   TrustedBy,
-  VerifiedBadge,
 } from "@/features/home";
 import { homeFaqs } from "@/features/home/data/faqs";
 import { ServicesAccordion } from "@/features/services";
@@ -21,7 +20,6 @@ export default function HomePage() {
   return (
     <>
       <HomeBanner />
-      <VerifiedBadge />
       <TrustedBy />
       <OurWork />
       <ServicesAccordion />

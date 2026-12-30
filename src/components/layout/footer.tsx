@@ -6,6 +6,7 @@ import {
   FacebookIcon,
   InstagramIcon,
   LinkedinIcon,
+  VerifiedBadge,
   YoutubeIcon,
 } from "@/components/shared";
 import { Container } from "@/components/ui";
@@ -113,6 +114,8 @@ export function Footer() {
                 </li>
               ))}
             </ul>
+
+            <VerifiedBadge className="mt-6" />
           </div>
 
           {/* Get in touch */}
